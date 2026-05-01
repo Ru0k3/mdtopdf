@@ -1,0 +1,10 @@
+{
+  "preset": "default",
+  "fontFamily": "DocumentFont",
+  "fontDir": "fonts",
+  "fontRegular": "Document-Regular.ttf",
+  "fontBold": "Document-Bold.ttf",
+  "fontItalic": "Document-Italic.ttf",
+  "fontBoldItalic": "Document-BoldItalic.ttf"
+}
+

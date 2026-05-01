@@ -1,0 +1,41 @@
+{
+  "name": "mdtopdf",
+  "version": "0.1.0",
+  "description": "Configurable Markdown to PDF CLI built on Pandoc",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./presets": "./src/presets.js"
+  },
+  "bin": {
+    "mdtopdf": "./src/cli.js"
+  },
+  "scripts": {
+    "build": "bun build ./src/cli.js --compile --outfile dist/mdtopdf",
+    "check": "node ./src/cli.js --check",
+    "clean": "rm -rf dist out tmp",
+    "dev": "node ./src/cli.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "markdown",
+    "pdf",
+    "pandoc",
+    "cli"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "docs",
+    "examples",
+    "src",
+    "templates",
+    "README.md",
+    "SKILL.md"
+  ],
+  "dependencies": {
+    "commander": "^11.1.0"
+  }
+}

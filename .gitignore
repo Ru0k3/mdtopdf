@@ -1,0 +1,26 @@
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/
+
+# Dependencies
+node_modules/
+
+# Build and generated output
+dist/
+out/
+tmp/
+coverage/
+*.log
+*.pdf
+*.aux
+*.toc
+*.out
+*.synctex.gz
+*.tgz
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.local

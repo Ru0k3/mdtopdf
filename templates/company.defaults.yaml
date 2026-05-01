@@ -1,0 +1,9 @@
+pdf-engine: xelatex
+standalone: true
+from: markdown
+variables:
+  papersize: a4
+  geometry: margin=2.5cm,headheight=44pt,headsep=20pt
+  fontsize: 11pt
+  linestretch: 1.15
+  pagestyle: empty

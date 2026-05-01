@@ -1,0 +1,10 @@
+{
+  "preset": "letterhead",
+  "out": "out/document.pdf",
+  "logo": "assets/logo.png",
+  "logoAllPages": true,
+  "logoHeight": "1.2cm",
+  "headheight": "44pt",
+  "headsep": "20pt"
+}
+
